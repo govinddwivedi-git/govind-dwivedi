@@ -1,4 +1,4 @@
-# Personal Portfolio Website
+# Personal Portfolio Website (Deprecated)
 
 A modern, responsive portfolio website built with React, Framer Motion, and Tailwind CSS to showcase my skills, projects, education, and work experience.
 
